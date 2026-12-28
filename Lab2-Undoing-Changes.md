@@ -66,7 +66,7 @@ git log --oneline         # bad commit still there but neutralized
 ## Step 10 — Reset Soft (reset --soft)
 
 > **Use it when:** the commit itself was premature but the work is fine — you forgot a file, typo'd the message, or want to combine two commits into one. `--soft` deletes the commit and leaves your changes staged, ready to re-commit properly.
-> **Real example:** you commit as `"fix"`, then realise you left out `config.js`. `git reset --soft HEAD~1`, add the missing file, commit again with a proper message.
+> **Real example:** you commit as `"fix"`, then realise you left out `config.js`. `git reset --soft HEAD~\1`, add the missing file, commit again with a proper message.
 > **Only if:** you have not pushed that commit yet.
 
 In VSCode — open `hello.txt`, add a line:
